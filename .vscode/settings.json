@@ -1,0 +1,6 @@
+{
+  "python.defaultInterpreterPath": "C:/Users/saina/AppData/Local/Programs/Python/Python313/python.exe",
+  "python.analysis.extraPaths": [
+    "./apps/api"
+  ]
+}
