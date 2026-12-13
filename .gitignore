@@ -1,0 +1,12 @@
+
+# added by repo cleanup
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.next/
